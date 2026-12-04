@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FormFit – Privacy policy</title>
+<meta name="description" content="Privacy policy for FormFit, an offline photo and signature resizer for exam forms.">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root {
+    --bg: #f4f7fa;
+    --surface: #ffffff;
+    --text: #14202b;
+    --muted: #4f5d6b;
+    --line: #d8e1ea;
+    --accent: #1e40af;
+    --accent-2: #0d9488;
+    --note-bg: #e5f3f1;
+    --note-line: #0d9488;
+    --th-bg: #eef3f8;
+    --link: #1e40af;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1520;
+      --surface: #131f2d;
+      --text: #e7eef5;
+      --muted: #a2b3c4;
+      --line: #243446;
+      --accent: #8fb0ff;
+      --accent-2: #2dd4bf;
+      --note-bg: #10282a;
+      --note-line: #2dd4bf;
+      --th-bg: #182739;
+      --link: #8fb0ff;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Helvetica, Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+  a { color: var(--link); text-underline-offset: 3px; }
+  a:focus-visible, summary:focus-visible {
+    outline: 3px solid var(--accent-2);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  .wrap {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+  }
+
+  header.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+  }
+  .brand svg { flex: none; width: 44px; height: 44px; }
+  .wordmark {
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    color: var(--accent);
+  }
+  @supports (background-clip: text) or (-webkit-background-clip: text) {
+    .wordmark {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+    }
+  }
+  .tagline { margin: 0.2rem 0 0; font-size: 0.85rem; color: var(--muted); line-height: 1.2; }
+
+  h1 {
+    font-size: clamp(2rem, 6vw, 2.6rem);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+    margin: 0 0 0.5rem;
+  }
+  .updated { color: var(--muted); margin: 0 0 2rem; font-size: 0.95rem; }
+
+  .summary {
+    background: var(--note-bg);
+    border-left: 4px solid var(--note-line);
+    border-radius: 0 10px 10px 0;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 2.5rem;
+  }
+  .summary h2 { margin: 0 0 0.5rem; font-size: 1.15rem; }
+  .summary ul { margin: 0; padding-left: 1.2rem; }
+  .summary li { margin: 0.3rem 0; }
+
+  h2 {
+    font-size: 1.35rem;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    margin: 2.6rem 0 0.6rem;
+    scroll-margin-top: 1rem;
+  }
+  p { margin: 0.6rem 0; }
+  ul { padding-left: 1.2rem; }
+  li { margin: 0.35rem 0; }
+
+  .table-scroll {
+    overflow-x: auto;
+    margin: 1rem 0;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+  }
+  table { border-collapse: collapse; width: 100%; min-width: 34rem; font-size: 0.97rem; }
+  th, td { text-align: left; vertical-align: top; padding: 0.7rem 0.9rem; border-bottom: 1px solid var(--line); }
+  th { background: var(--th-bg); font-weight: 650; }
+  tr:last-child td { border-bottom: 0; }
+
+  .contact {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin-top: 0.8rem;
+  }
+  .contact p { margin: 0.25rem 0; }
+
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+
+  @media print {
+    body { background: #fff; color: #000; }
+    .summary, .contact, .table-scroll { border-color: #999; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="brand">
+    <svg viewBox="0 0 48 48" role="img" aria-label="FormFit app icon">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#1e40af"/>
+          <stop offset="1" stop-color="#0d9488"/>
+        </linearGradient>
+      </defs>
+      <rect width="48" height="48" rx="12" fill="url(#g)"/>
+      <rect x="11" y="9" width="26" height="30" rx="4" fill="none" stroke="#fff" stroke-width="2.5"/>
+      <circle cx="24" cy="21" r="4.5" fill="#fff"/>
+      <path d="M15.5 34c1.2-4.2 4.4-6.2 8.5-6.2s7.3 2 8.5 6.2z" fill="#fff"/>
+    </svg>
+    <div>
+      <div class="wordmark">FormFit</div>
+      <p class="tagline">Photo &amp; signature resizer</p>
+    </div>
+  </header>
+
+  <h1>Privacy policy</h1>
+  <p class="updated">Last updated: 3 December 2026</p>
+
+  <section class="summary" aria-labelledby="short">
+    <h2 id="short">The short version</h2>
+    <ul>
+      <li>Your photos and signatures are processed on your phone. They are never uploaded to us or to any server, and they are never used for ads.</li>
+      <li>There are no accounts in the app.</li>
+      <li>The app shows ads from Google AdMob. To show them, Google collects some device information, such as your advertising ID and IP address (details in the Ads section).</li>
+      <li>The app uses the internet to download the list of exam photo sizes and to load ads.</li>
+      <li>We do not sell your personal information.</li>
+    </ul>
+  </section>
+
+  <p>
+    This policy explains what the FormFit app (“the app”, “we”) does with your information.
+    FormFit helps you resize, crop and compress photos, signatures and documents to the sizes that exam and
+    application forms ask for.
+  </p>
+
+  <h2 id="what">What the app handles</h2>
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr><th>Information</th><th>What happens to it</th><th>Leaves your device?</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Photos, signatures and documents you pick or take</td>
+          <td>Resized, cropped, compressed and (if you choose) given a white background, all on your phone.</td>
+          <td>No</td>
+        </tr>
+        <tr>
+          <td>Name and date you type for the photo strip</td>
+          <td>Drawn onto your image on your phone.</td>
+          <td>No</td>
+        </tr>
+        <tr>
+          <td>Settings, favourite and custom presets</td>
+          <td>Stored in the app’s private storage on your phone.</td>
+          <td>No, apart from Android’s own backup if you have it turned on (see below)</td>
+        </tr>
+        <tr>
+          <td>Exam size list (presets)</td>
+          <td>The app downloads a public file of exam sizes from GitHub and keeps a copy on your phone so it also works offline.</td>
+          <td>Only a normal web request is made. The app sends none of your photos or personal details.</td>
+        </tr>
+        <tr>
+          <td>Advertising information</td>
+          <td>When an ad loads, Google AdMob collects your advertising ID, IP address, ad interactions and diagnostic data (see “Ads” below).</td>
+          <td>Yes, to Google, for showing ads and measuring them</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>We ourselves do not collect your name, email address, phone number, precise location or contacts. The only device identifiers involved are the ones our ad partner collects to show ads, described in the Ads section below.</p>
+
+  <h2 id="permissions">Permissions</h2>
+  <p>
+    The app uses the internet permission to download the exam size list and to load ads, plus a network-status permission added by the ads library.
+    It also declares the advertising ID permission, which lets ads use your Android advertising ID (you can reset or delete it in your phone’s settings).
+    It does not ask for camera, storage, microphone, location or contacts permissions.
+    To choose a photo, the app uses Android’s built-in photo picker. To take a photo, it opens your phone’s own camera app.
+    The app only receives the picture you select or take.
+  </p>
+
+  <h2 id="saving">Saving and sharing your files</h2>
+  <ul>
+    <li>When you tap Save, the result is stored on your phone: in the Pictures/FormFit folder (images) or Documents/FormFit folder (PDFs) on Android 10 and newer, or in the location you choose on older versions.</li>
+    <li>When you tap Share, a temporary copy is placed in the app’s cache and handed to the app you pick in Android’s share sheet. What that app does with the file is covered by its own privacy policy.</li>
+    <li>Temporary copies are cleaned up automatically, or when you clear the app’s storage.</li>
+  </ul>
+
+  <h2 id="ml">On-device background tool</h2>
+  <p>
+    The “Make background white” feature can use Google ML Kit Selfie Segmentation. The model is included in the app and runs on your phone,
+    so your photo is not sent anywhere to be analysed. Google describes the limited technical information that ML Kit may collect in
+    its <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener">ML Kit data disclosure</a>.
+  </p>
+
+  <h2 id="third">Third parties</h2>
+  <ul>
+    <li><strong>Google AdMob</strong> provides the ads in the app and collects the information described in the Ads section.</li>
+    <li><strong>GitHub</strong> hosts the public exam size list. When the app downloads it, GitHub can see standard connection information such as your IP address, as with any website.</li>
+    <li><strong>Custom sync address.</strong> If you enter your own address for the exam size list in the app, the app contacts that address instead. That server’s operator controls how it handles the request.</li>
+    <li><strong>Android backup.</strong> Depending on your phone’s settings, Android may back up the app’s small settings file (your preferences and presets, not your photos) to your Google account. You control this in your phone’s backup settings.</li>
+  </ul>
+
+  <h2 id="ads">Ads</h2>
+  <p>
+    FormFit is free and shows ads provided by Google AdMob. When the app loads an ad, the Google Mobile Ads SDK built into the app may automatically collect and use:
+  </p>
+  <ul>
+    <li><strong>IP address</strong>, which can be used to estimate the general location of your device.</li>
+    <li><strong>Ad interactions</strong>, such as app launches, taps and video views.</li>
+    <li><strong>Diagnostic information</strong>, such as app launch time and hangs related to the ads.</li>
+    <li><strong>Device identifiers</strong>, including your Android advertising ID and an app set ID.</li>
+  </ul>
+  <p>
+    This information is used to show ads, measure how they perform and prevent fraud. Google handles it under
+    <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google’s own policies</a>.
+    Your photos, signatures, documents and the name and date you type are never sent to Google or used for ads.
+  </p>
+  <p><strong>Your choices</strong></p>
+  <ul>
+    <li>You can reset or delete your advertising ID, or turn off ad personalisation, in your Android settings (usually under Privacy or Google, then Ads).</li>
+    <li>You can manage the ads Google shows you at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a>.</li>
+    <li>Where the law requires it (for example in the European Economic Area, the UK and Switzerland), the app asks for your consent before showing personalised ads and lets you change your choice later.</li>
+  </ul>
+  <p>We do not use any other analytics or tracking tools, and we do not sell your personal information.</p>
+
+  <h2 id="retention">How long data is kept, and deleting it</h2>
+  <p>
+    We keep no copies of your photos or files, because they never reach us. The app’s settings and cached presets stay on your phone until you
+    clear the app’s storage or uninstall the app. Files you saved to your gallery or Documents folder stay there until you delete them yourself. Information that Google collects for ads is kept under Google’s own retention policies.
+  </p>
+
+  <h2 id="children">Children</h2>
+  <p>
+    The app is not directed at children under 13, and we do not knowingly collect personal information from children. Ads in the app are not meant for children.
+    If you are a parent or guardian and believe a child has used the app, contact us below.
+  </p>
+
+  <h2 id="affiliation">Not an official app</h2>
+  <p>
+    FormFit is an independent app. It is not affiliated with, endorsed by or connected to any government body, exam authority or recruitment agency.
+    Photo and signature requirements change from time to time. Always check the official notification for your form before you upload.
+  </p>
+
+  <h2 id="changes">Changes to this policy</h2>
+  <p>
+    If the app starts handling information differently, we will update this page and change the date at the top.
+    Please check back from time to time.
+  </p>
+
+  <h2 id="contact">Contact</h2>
+  <p>Questions about this policy or about your information? Get in touch:</p>
+  <div class="contact">
+    <p><strong>FormFit</strong></p>
+    <!-- REPLACE the email below with your real support email address. -->
+    <p>Email: <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+  </div>
+
+  <footer>
+    <p>© 2026 FormFit. This policy applies to the FormFit app for Android.</p>
+  </footer>
+
+</main>
+</body>
+</html>
