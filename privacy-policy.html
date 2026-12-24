@@ -166,7 +166,7 @@
   </header>
 
   <h1>Privacy policy</h1>
-  <p class="updated">Last updated: 3 December 2026</p>
+  <p class="updated">Last updated: 23 December 2026</p>
 
   <section class="summary" aria-labelledby="short">
     <h2 id="short">The short version</h2>
@@ -213,6 +213,11 @@
           <td>Only a normal web request is made. The app sends none of your photos or personal details.</td>
         </tr>
         <tr>
+          <td>Pages you scan with Scan Document</td>
+          <td>Captured, straightened and cleaned up by Google’s document scanner, which runs on your phone, and then handed to FormFit as images for resizing or for a PDF.</td>
+          <td>No. The scanner works on your phone.</td>
+        </tr>
+        <tr>
           <td>Advertising information</td>
           <td>When an ad loads, Google AdMob collects your advertising ID, IP address, ad interactions and diagnostic data (see “Ads” below).</td>
           <td>Yes, to Google, for showing ads and measuring them</td>
@@ -229,6 +234,7 @@
     It does not ask for camera, storage, microphone, location or contacts permissions.
     To choose a photo, the app uses Android’s built-in photo picker. To take a photo, it opens your phone’s own camera app.
     The app only receives the picture you select or take.
+    The Scan Document feature uses the camera screen of Google Play services, so FormFit itself still does not ask for camera permission. The first time you scan, Android may ask you to allow the camera for Google Play services.
   </p>
 
   <h2 id="saving">Saving and sharing your files</h2>
@@ -245,8 +251,19 @@
     its <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener">ML Kit data disclosure</a>.
   </p>
 
+  <h2 id="scanner">Document scanner</h2>
+  <p>
+    The “Scan Document” feature uses the Google ML Kit Document Scanner. The scanner’s screens, edge detection, cropping and clean-up tools are provided by Google Play services, and Google states that the whole scanning flow runs on your device.
+    The first time you use it, Google Play services may download the scanner’s models and resources, which needs an internet connection and is handled by Google Play services, not by FormFit.
+  </p>
+  <p>
+    You can scan with the camera or pick existing photos inside the scanner. FormFit only receives the pages you choose to send back. We do not upload them. Google describes the limited technical information that ML Kit may collect in its
+    <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener">ML Kit data disclosure</a>.
+  </p>
+
   <h2 id="third">Third parties</h2>
   <ul>
+    <li><strong>Google Play services</strong> provides the document scanner (see above) and, when you open the app, checks through Google Play whether a newer version of FormFit is available. FormFit does not send your files for this.</li>
     <li><strong>Google AdMob</strong> provides the ads in the app and collects the information described in the Ads section.</li>
     <li><strong>GitHub</strong> hosts the public exam size list. When the app downloads it, GitHub can see standard connection information such as your IP address, as with any website.</li>
     <li><strong>Custom sync address.</strong> If you enter your own address for the exam size list in the app, the app contacts that address instead. That server’s operator controls how it handles the request.</li>
@@ -255,7 +272,7 @@
 
   <h2 id="ads">Ads</h2>
   <p>
-    FormFit is free and shows ads provided by Google AdMob. When the app loads an ad, the Google Mobile Ads SDK built into the app may automatically collect and use:
+    FormFit is free and shows ads provided by Google AdMob. Ads can appear as a banner, as a full-screen ad when the app opens or after you save a file, and as a small card in the exit confirmation. When the app loads an ad, the Google Mobile Ads SDK built into the app may automatically collect and use:
   </p>
   <ul>
     <li><strong>IP address</strong>, which can be used to estimate the general location of your device.</li>
@@ -305,7 +322,7 @@
   <div class="contact">
     <p><strong>FormFit</strong></p>
     <!-- REPLACE the email below with your real support email address. -->
-    <p>Email: <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+    <p>Email: <a href="mailto:Developers.pcmedia@gmail.com">Developers.pcmedia@gmail.com</a></p>
   </div>
 
   <footer>
